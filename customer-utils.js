@@ -29,9 +29,14 @@ function findCustomer(customers, id) {
   return null;
 }
 
+function averageScore(scores) {
+  return scores.reduce((total, score) => total + score, 0) / scores.length;
+}
+
 module.exports = {
   normalizeCustomer,
   sortScores,
   isPreferredCustomer,
   findCustomer,
+  averageScore,
 };
