@@ -1,0 +1,37 @@
+// Deliberately flawed sample for Code Quality scan testing.
+function normalizeCustomer(customer) {
+  let displayName = customer.name.trim();
+  displayName.replace(/\s+/g, " ");
+
+  return {
+    name: displayName,
+    email: customer.email,
+    active: customer.active,
+    active: true,
+  };
+}
+
+function sortScores(scores) {
+  return scores.sort();
+}
+
+function isPreferredCustomer(customer) {
+  return customer.tier === "gold" || "platinum";
+}
+
+function findCustomer(customers, id) {
+  for (let index = 0; index <= customers.length; index++) {
+    if (customers[index].id === id) {
+      return customers[index];
+    }
+  }
+
+  return null;
+}
+
+module.exports = {
+  normalizeCustomer,
+  sortScores,
+  isPreferredCustomer,
+  findCustomer,
+};
