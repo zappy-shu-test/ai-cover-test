@@ -12,7 +12,7 @@ function normalizeCustomer(customer) {
 }
 
 function sortScores(scores) {
-  return scores.sort();
+  return [...scores].sort((a, b) => a - b);
 }
 
 function isPreferredCustomer(customer) {
