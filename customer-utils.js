@@ -16,7 +16,7 @@ function sortScores(scores) {
 }
 
 function isPreferredCustomer(customer) {
-  return customer.tier === "gold" || "platinum";
+  return customer.tier === "gold" || customer.tier === "platinum";
 }
 
 function findCustomer(customers, id) {
