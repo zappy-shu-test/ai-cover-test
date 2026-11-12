@@ -1,7 +1,7 @@
 // Deliberately flawed sample for Code Quality scan testing.
 function normalizeCustomer(customer) {
   let displayName = customer.name.trim();
-  displayName.replace(/\s+/g, " ");
+  displayName = displayName.replace(/\s+/g, " ");
 
   return {
     name: displayName,
