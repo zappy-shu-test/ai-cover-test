@@ -7,7 +7,6 @@ function normalizeCustomer(customer) {
     name: displayName,
     email: customer.email,
     active: customer.active,
-    active: true,
   };
 }
 
