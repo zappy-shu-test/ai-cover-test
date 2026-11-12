@@ -30,6 +30,10 @@ function findCustomer(customers, id) {
 }
 
 function averageScore(scores) {
+  if (scores.length === 0) {
+    return null;
+  }
+
   return scores.reduce((total, score) => total + score, 0) / scores.length;
 }
 
