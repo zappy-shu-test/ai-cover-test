@@ -20,7 +20,7 @@ function isPreferredCustomer(customer) {
 }
 
 function findCustomer(customers, id) {
-  for (let index = 0; index <= customers.length; index++) {
+  for (let index = 0; index < customers.length; index++) {
     if (customers[index].id === id) {
       return customers[index];
     }
